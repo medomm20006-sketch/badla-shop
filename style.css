@@ -21,5 +21,19 @@ header{position: fixed;
      main article p {color:#D4AF37; font-size: 25px;margin-left: 20px;}
      main article a{display: block; text-decoration: none;font-size: 25px;width: 70%;color: #0F201A;background-color: white;border-radius: 20px;font-weight: bold;text-align: center;padding: 15px;}
      #foot{color: white;text-decoration: none;}
-     @media(max-width:600px){main{grid-template-columns:repeat(2, 1fr);} main article h2{font-size: 16px;} main article p{font-size: 15px;} .hero h1{font-size: 32px !important;line-height: 1.2 !important;
-    letter-spacing: normal !important; word-break: keep-all !important; } .hero{padding: v 40px 15px !important;text-align: center !important;}.hero p{font-size: 16px !important;}}
+@media (max-width: 768px) {
+  .hero, .hero *, .hero-title, .hero h1, .hero h2 {
+    writing-mode: horizontal-tb !important;
+    transform: none !important;
+    display: block !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    font-size: 28px !important;
+    line-height: 1.3 !important;
+    letter-spacing: 0 !important;
+    white-space: normal !important;
+    word-break: normal !important;
+    text-align: center !important;
+    flex-direction: column !important;
+  }
+}
